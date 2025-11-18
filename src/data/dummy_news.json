@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1,
+    "title": "Germany approves new offshore wind capacity targets for 2026",
+    "excerpt": "Regulators raised targets as part of a push to meet net-zero goals; incumbents expect increased turbine orders.",
+    "body": "Germany's energy ministry approved raised offshore wind capacity targets for 2026. Industry players expect larger turbine procurement and accelerated permitting timelines. Impact on wholesale power prices likely gradual.",
+    "timestamp": "2025-11-15T08:30:00Z",
+    "commodity": "Electricity",
+    "source": "Internal Reports",
+    "region": "Germany"
+  },
+  {
+    "id": 2,
+    "title": "WTI crude futures slip after inventory surprise",
+    "excerpt": "Inventories rose more than forecast; traders revise short-term outlook for WTI while monitoring refinery run rates.",
+    "body": "US weekly EIA showed a higher-than-expected build in crude inventories. WTI futures fell 1.5% intraday. Market commentary focuses on refinery throughput and export demand.",
+    "timestamp": "2025-11-16T14:00:00Z",
+    "commodity": "Crude Oil",
+    "source": "Market Data",
+    "region": "North America"
+  },
+  {
+    "id": 3,
+    "title": "LNG exports to Europe see seasonal uptick, prices firm",
+    "excerpt": "Shipments to northwest Europe increased, tightening spot market balances and boosting prompt prices.",
+    "body": "Spot cargoes to Europe increased due to seasonal demand. Traders note higher charter rates and tighter time spreads, pushing prompt prices up.",
+    "timestamp": "2025-11-15T11:20:00Z",
+    "commodity": "Natural Gas",
+    "source": "News",
+    "region": "Europe"
+  },
+  {
+    "id": 4,
+    "title": "Brent-WTI spread narrows amid arbitrage flows",
+    "excerpt": "Middle East supply shifts and Atlantic arbitrage flows narrowed the benchmark spread this week.",
+    "body": "Changes in freight economics and arbitrage between the Atlantic basin and US Gulf tightened the Brent-WTI spread. Options market implied volatility picked up.",
+    "timestamp": "2025-11-14T09:10:00Z",
+    "commodity": "Crude Oil",
+    "source": "Market Data",
+    "region": "Europe"
+  },
+  {
+    "id": 5,
+    "title": "EU gas storage at 85% — analysts comfortable for winter",
+    "excerpt": "Higher-than-average inventories and steady pipeline flows keep short-term supply risk low for the EU region.",
+    "body": "Storage across key EU countries sits at 85% of capacity. Analysts say there's a comfortable buffer but warn of possible local bottlenecks.",
+    "timestamp": "2025-11-13T07:00:00Z",
+    "commodity": "Natural Gas",
+    "source": "Internal Reports",
+    "region": "Europe"
+  },
+  {
+    "id": 6,
+    "title": "Carbon credit prices stable as compliance deadlines approach",
+    "excerpt": "Market liquidity remains thin, but regulatory clarity has calmed short-term price swings.",
+    "body": "Compliance-driven buying ahead of quarter-end kept carbon credit prices steady. Market participants cite thin liquidity as the main source of price sensitivity.",
+    "timestamp": "2025-11-12T16:45:00Z",
+    "commodity": "Carbon Credits",
+    "source": "News",
+    "region": "Europe"
+  }
+]
+
